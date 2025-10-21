@@ -1,4 +1,4 @@
-# 🌾 SmartCrop: Crop Prediction Web App
+# SmartCrop: Crop Prediction Web App
 
 SmartCrop is a Flask-based machine learning web application that predicts the most suitable crop to grow based on soil nutrients and weather conditions.  
 The model uses the **Crop Recommendation Dataset** and provides instant predictions through an interactive and user-friendly web interface.
@@ -6,7 +6,6 @@ The model uses the **Crop Recommendation Dataset** and provides instant predicti
 ---
 
 ## 📁 Project Structure
-- 📦 SmartCrop
 - ├── app.py # Flask main application
 - ├── model.py # Model training and saving script
 - ├── model.pkl # Trained ML model file
@@ -58,20 +57,6 @@ The dataset Crop_recommendation.csv contains the following features:
 - **Scikit-learn**
 - **Pickle**
 - **HTML / CSS**
-
----
-## 🧠 Dataset Information
-The dataset Crop_recommendation.csv contains the following features:
-| Feature     | Description                |
-| ----------- | -------------------------- |
-| N           | Nitrogen content in soil   |
-| P           | Phosphorus content in soil |
-| K           | Potassium content in soil  |
-| temperature | Average temperature (°C)   |
-| humidity    | Relative humidity (%)      |
-| ph          | pH value of the soil       |
-| rainfall    | Annual rainfall (mm)       |
-| label       | Suitable crop name         |
 
 ---
 
