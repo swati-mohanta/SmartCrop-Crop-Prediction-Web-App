@@ -6,17 +6,17 @@ The model uses the **Crop Recommendation Dataset** and provides instant predicti
 ---
 
 ## 📁 Project Structure
-📦 SmartCrop
-├── app.py # Flask main application
-├── model.py # Model training and saving script
-├── model.pkl # Trained ML model file
-├── Crop_recommendation.csv # Dataset used for model training
-├── /static
-│ ├── style.css
-│ └── background.jpg
-├── /templates
-│ └── index.html
-└── README.md
+- 📦 SmartCrop
+- ├── app.py # Flask main application
+- ├── model.py # Model training and saving script
+- ├── model.pkl # Trained ML model file
+- ├── Crop_recommendation.csv # Dataset used for model training
+- ├── /static
+- │ ├── style.css
+- │ └── background.jpg
+- ├── /templates
+- │ └── index.html
+- └── README.md
 
 ---
 
@@ -76,12 +76,12 @@ The dataset Crop_recommendation.csv contains the following features:
 ---
 
 ## 📊 Model Details
-Algorithm: Random Forest Classifier
-Goal: Predict the best crop for given soil and weather conditions
-Output: Recommended crop name
-Saved Model: model.pkl
+- **Algorithm:** Random Forest Classifier
+- **Goal:** Predict the best crop for given soil and weather conditions
+- **Output:** Recommended crop name
+- **Saved Model:** model.pkl
 
 ---
 
 ## 🌾 Acknowledgment
-Dataset Source: Crop Recommendation Dataset - Kaggle
+-**Dataset Source:** [Crop Recommendation Dataset - Kaggle](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset)
