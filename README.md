@@ -1,7 +1,6 @@
 # SmartCrop: Crop Prediction Web App
 
-SmartCrop is a Flask-based machine learning web application that predicts the most suitable crop to grow based on soil nutrients and weather conditions.  
-The model uses the **Crop Recommendation Dataset** and provides instant predictions through an interactive and user-friendly web interface.
+SmartCrop is a Flask-based machine learning web application that predicts the most suitable crop to grow based on soil nutrients and weather conditions. The model uses the **Crop Recommendation Dataset** and provides instant predictions through an interactive and user-friendly web interface.
 
 ---
 
@@ -19,7 +18,7 @@ The model uses the **Crop Recommendation Dataset** and provides instant predicti
 
 ---
 
-🧠 Dataset Information
+## 🧠 Dataset Information
 The dataset Crop_recommendation.csv contains the following features:
 | Feature     | Description                |
 | ----------- | -------------------------- |
@@ -69,4 +68,4 @@ The dataset Crop_recommendation.csv contains the following features:
 ---
 
 ## 🌾 Acknowledgment
--**Dataset Source:** [Crop Recommendation Dataset - Kaggle](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset)
+**Dataset Source:** [Crop Recommendation Dataset - Kaggle](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset)
