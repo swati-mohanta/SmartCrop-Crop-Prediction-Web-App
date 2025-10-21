@@ -20,6 +20,21 @@ The model uses the **Crop Recommendation Dataset** and provides instant predicti
 
 ---
 
+🧠 Dataset Information
+The dataset Crop_recommendation.csv contains the following features:
+| Feature     | Description                |
+| ----------- | -------------------------- |
+| N           | Nitrogen content in soil   |
+| P           | Phosphorus content in soil |
+| K           | Potassium content in soil  |
+| temperature | Average temperature (°C)   |
+| humidity    | Relative humidity (%)      |
+| ph          | pH value of the soil       |
+| rainfall    | Annual rainfall (mm)       |
+| label       | Suitable crop name         |
+
+---
+
 ## ⚙️ Features
 - Predicts the best crop to grow using parameters such as:
   - Nitrogen (N)
@@ -45,22 +60,7 @@ The model uses the **Crop Recommendation Dataset** and provides instant predicti
 - **HTML / CSS**
 
 ---
-
-## 🚀 How to Run
-
-### 1️⃣ Clone the repository
-```bash
-git clone https://github.com/<swati-mohanta>/SmartCrop.git
-cd SmartCrop
-
-2️⃣ Install dependencies
-pip install -r requirements.txt
-
-3️⃣ Run the app
-python app.py
-Then open your browser and go to 👉 http://127.0.0.1:5000/
-
-🧠 Dataset Information
+## 🧠 Dataset Information
 The dataset Crop_recommendation.csv contains the following features:
 | Feature     | Description                |
 | ----------- | -------------------------- |
@@ -75,10 +75,13 @@ The dataset Crop_recommendation.csv contains the following features:
 
 ---
 
-📊 Model Details
-Algorithm: Random Forest Classifier (commonly used for this dataset)
-Output: Recommended crop name based on input parameters
-Trained model saved as model.pkl
+## 📊 Model Details
+Algorithm: Random Forest Classifier
+Goal: Predict the best crop for given soil and weather conditions
+Output: Recommended crop name
+Saved Model: model.pkl
 
-🌾 Acknowledgment
+---
+
+## 🌾 Acknowledgment
 Dataset Source: Crop Recommendation Dataset - Kaggle
